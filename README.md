@@ -11,3 +11,4 @@ Requirements: PHP with the `mysqli` extension and MySQL or MariaDB.
 3. Update the database host, username, password, and database name in `connection.php` if your local settings differ. The default settings are for a local XAMPP installation.
 4. From this directory, start PHP's development server:
 5. Open http://127.0.0.1:8000/.
+6. first we have to start the server. then open the link 
